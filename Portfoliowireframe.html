@@ -1,186 +1,94 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <title>Portfolio Wireframe</title>
-</head>
-<body>
-  <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Navbar Example</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahek Joshi | Portfolio</title>
   <style>
-    /* Navbar container */
-    .navbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background-color:azure;
-      padding: 10px 20px;
-      font-family: Arial, sans-serif;
-    }
-
-    /* Logo */
-    .logo {
-      font-size: 24px;
-      font-weight: bold;
-      color: #333;
-    }
-
-    /* Links */
-    .nav-links {
-      display: flex;
-      gap: 20px;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: blue;
-      font-weight: 500;
-    }
-
-    .nav-links a:hover {
-      color: darkblue;
-    }
-
-    /* Button */
-    .hire-btn {
-      background-color: #007bff;
-      color: white;
-      padding: 8px 16px;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      font-weight: bold;
-    }
-
-    .hire-btn:hover {
-      background-color: #0056b3;
-    }
+    body { margin: 0; font-family: Arial, sans-serif; color: #333; line-height: 1.6; }
+    .navbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; background: azure; padding: 10px 20px; }
+    .logo { font-size: 24px; font-weight: bold; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .nav-links a { text-decoration: none; color: blue; }
+    .hire-btn { background: #007bff; color: white; padding: 8px 16px; border-radius: 4px; text-decoration: none; font-weight: bold; }
+    section { max-width: 800px; margin: 0 auto; padding: 20px; }
+    h2 { color: #0056b3; border-bottom: 2px solid #007bff; }
+    .name { color: red; }
+    .photo { width: 200px; max-width: 100%; border-radius: 10px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills span { background: #e7f1ff; padding: 8px 16px; border-radius: 20px; }
+    table { width: 100%; border-collapse: collapse; }
+    td { border: 1px solid #ccc; padding: 8px; }
   </style>
 </head>
 <body>
 
-  <!-- Navbar -->
   <div class="navbar">
-    <div class="logo">P</div>
-     
-
+    <div class="logo">MJ</div>
     <div class="nav-links">
-      <a href="#Home">Home</a>
-      <a href="#About Me">About Me</a>
-      <a href="#Skills">Skills</a>
-      <a href="#Project">Project</a>
-      <a href="#Education">Education</a>
-      <a href="#Contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <!-- <a href="#projects">Projects</a> -->
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
     </div>
-
-    <button class="hire-btn">Hire Me!</button>
+    <a class="hire-btn" href="mailto:mahekjoshi@gmail.com">Hire Me!</a>
   </div>
-  </body>
-  
 
+  <section id="home">
+    <img class="photo" src="C:\Users\Mahek Joshi\OneDrive\Documents\DOCUMENT\mahek\Professional Passport Portrait.jpg" alt="Mahek Joshi">
+    <h1>Hello, I'm <span class="name">Mahek Joshi</span></h1>
+    <h3>B.Sc. IT Student</h3>
+    <p>Welcome to my portfolio!</p>
+  </section>
 
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a B.Sc. IT student at H. N. Shukla College (Saurashtra University). I love web development, AI projects and creative coding. My goal is to build professional projects and become a Full Stack Developer.</p>
+  </section>
 
-<!-- About Me Section -->
-<table border="1" width="100%">
-  <tr>
-    <td width="70%">
-      <h1>Hello I'm</h1>
-      <h1 style="color:red;">Mahek Joshi</h1>
-      <h2 style="color:#0056b3;">B.Sc. IT Student</h2>
-      <p>
-        I am a B.Sc. IT student at Saurashtra University.  
-        I love web development, AI projects, and creative coding.  
-        My goal is to build professional projects and score high in exams.
-      </p>
-    </td>
-    <td width="30%" align="center">
-      <img src="C:\Users\Mahek Joshi\Downloads\Copilot_20260709_170427.jpg" height="10px" width="10px">
-    </td>
-  </tr>
-   <hr>
-<p>Welcome to my portfolio! Check out my latest projects...</p>
-</table>
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <span>C Language</span>
+      <span>HTML5</span>
+      <span>CSS3</span>
+      <span>Bootstrap</span>
+    </div>
+  </section>
 
-<!-- Skills Section -->
-<table border="1" width="100%">
-  <tr>
-    <th colspan="4">My Skills</th>
-  </tr>
-  <tr>
-    <td align="center">C Language<img src="https://tse3.mm.bing.net/th/id/OIP.ZRfGhW2W888HTFu85-74GwHaHh?r=0&pid=Api&P=0&h=180" width="150"></td>
-    <td align="center">HTML5<img src="https://w7.pngwing.com/pngs/940/524/png-transparent-html5-plain-wordmark-logo-icon.png" width="150"></td>
-    <td align="center">CSS3<img src="https://tse4.mm.bing.net/th/id/OIP.0ZN0gOuH9NhbKyLMLBv9DgHaHa?r=0&pid=Api&P=0&h=180" width="150"></td>
-    <td align="center">Bootstrap<img src="https://tse4.mm.bing.net/th/id/OIP.QPZqZkrpd0ybWei9xdIYqAHaF6?r=0&pid=Api&P=0&h=180" width="150"></td>
-  </tr>
-</table>
+  <!-- Project bani jaay pachhi aa section chalu karo (comment kadho)
+  <section id="projects">
+    <h2>Projects</h2>
+    <h3>Project name</h3>
+    <p>What it does and what you used.</p>
+    <a href="PROJECT-GITHUB-LINK">View on GitHub</a>
+  </section>
+  -->
 
-<!-- Projects Section -->
-<table border="1" width="100%">
-  <tr>
-    <th colspan="4">Projects</th>
-  </tr>
-  <tr>
-    <td align="center"></td>
-    <td align="center"><br>SmartMart Grid</td>
-    <td align="center"><br>Quiz App</td>
-    <td align="center"><br>AI Chatbot</td>
-  </tr>
-</table>
+  <section id="education">
+    <h2>Education</h2>
+    <table>
+      <tr><td>B.Sc. IT</td><td>H. N. Shukla College, Saurashtra University (Semester 3)</td></tr>
+      <tr><td>12th HSC</td><td>Vidhya Guru Science School (2025, 74%)</td></tr>
+      <tr><td>10th SSC</td><td>Shree Nalanda Vidhyalaya (2023, 82.66%)</td></tr>
+    </table>
+  </section>
 
-<!-- Education Section -->
-<table border="1" width="100%">
-  <tr>
-    <th colspan="2">Education</th>
-  </tr>
-  <tr>
-    <td>10th SSC</td>
-    <td>Shree Nalanda Vidhyalaya (2023, 82.66%)</td>
-  </tr>
-  <tr>
-    <td>12th HSC</td>
-    <td>Vidhya Guru Science School (2025,74%)</td>
-  </tr>
-  <tr>
-    <td>B.Sc. IT</td>
-    <td>Saurashtra University (Semester 3)</td>
-  </tr>
-</table>
+  <section id="courses">
+    <h2>Certified Courses</h2>
+    <table>
+      <tr><td>SQL &amp; RDBMS</td><td>Red &amp; White Multimedia Education</td></tr>
+      <tr><td>Full Stack Web Development</td><td>Red &amp; White Multimedia Education</td></tr>
+    </table>
+  </section>
 
-<!-- Certified Courses Section -->
-<table border="1" width="100%">
-  <tr>
-    <th colspan="2">Certified Courses</th>
-  </tr>
-  <tr>
-    <td>SQL & RDBMS</td>
-    <td>Red & White Multimedia Education</td>
-  </tr>
-  <tr>
-    <td>Full Stack Web Development</td>
-    <td>Red & White Multimedia Education</td>
-  </tr>
-</table>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mahekjoshi@gmail.com">mahekjoshi@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/mahekjoshi">linkedin.com/in/mahekjoshi</a></p>
+  </section>
 
-<!-- Contact Us Section -->
-<table border="1" width="100%">
-  <tr>
-    <th colspan="2">Contact Us</th>
-  </tr>
-  <tr>
-    <td>Mobile</td>
-    <td>+91 9016704883</td>
-  </tr>
-  <tr>
-    <td>Email</td>
-    <td>mahekjoshi@gmail.com</td>
-  </tr>
-  <tr>
-    <td>LinkedIn</td>
-    <td>linkedin.com/in/mahekjoshi</td>
-  </tr>
-</table>
- 
 </body>
 </html>
